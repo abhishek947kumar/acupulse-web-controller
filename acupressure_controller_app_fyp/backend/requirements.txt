@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+sqlmodel
+psycopg2-binary
+psycopg[binary]
+python-jose[cryptography]
+passlib[bcrypt]
+pydantic-settings
+alembic

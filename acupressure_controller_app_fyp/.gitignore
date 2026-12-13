@@ -1,0 +1,9 @@
+# Root .gitignore
+/screens/
+.idea/
+.vscode/
+*.pyc
+__pycache__/
+.env
+*.exe
+cloudflared.exe
